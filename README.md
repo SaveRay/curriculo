@@ -1,2 +1,2 @@
 # curriculo
-Aqui crie um currículo meu do futuro usando HTML e CSS
+Aqui criei um currículo meu do futuro usando HTML e CSS
